@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">0xODanny's GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits  : 2585, Total PRs: 93, Total PRs Merged: 84, Merged PRs Percentage: 90.32, Total PRs Reviewed: 0, Total Issues: 0, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits  : 2597, Total PRs: 93, Total PRs Merged: 84, Merged PRs Percentage: 90.32, Total PRs Reviewed: 0, Total Issues: 0, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 164.91349179395866;
+        stroke-dashoffset: 164.85566516845947;
       }
     }
   
